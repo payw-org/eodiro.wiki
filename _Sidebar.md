@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+**Terms**
+
 **Components**
 - Cushion
 - [Banner](Banner)
