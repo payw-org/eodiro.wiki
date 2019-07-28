@@ -1,3 +1,8 @@
+## eodiro(어디로)
+
+It is our software's name.
+
+
 ## App
 
 Apps indicate top level functions listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode for further children routes.
@@ -7,14 +12,14 @@ Apps indicate top level functions listed in the eodiro's home page, including ho
 
 They are lowercase and concatenated with a dash character. Because they are also frequently used in the html document as a class name.
 
-- home
-- preferences
-- vacant
 - class-search
-- meal
-- review
 - donation
+- home
 - inquiry
+- meal
+- preferences
+- review
+- vacant
 
 
 ## Banner
