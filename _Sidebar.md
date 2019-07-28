@@ -1,2 +1,6 @@
 **Components**
+- [EodiroPageBase](EodiroPageBase)
 - [Banner](Banner)
+
+**Middlewares**
+- route-change
