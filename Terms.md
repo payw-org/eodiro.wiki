@@ -10,7 +10,7 @@ Apps indicate top level functions listed in the eodiro's home page, including ho
 
 ### AppName
 
-They are lowercase and concatenated with a dash character. Because they are also frequently used in the html document as a class name.
+They are lowercase and concatenated with a dash character because they are also frequently used in the html document as a class name.
 
 - class-search
 - donation
