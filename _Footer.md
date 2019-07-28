@@ -1,1 +1,3 @@
-<center>Copyright ©️ 2019 PAYW</center>
+<p align="justify">
+Copyright ©️ 2019 PAYW
+</p>
