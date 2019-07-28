@@ -5,4 +5,4 @@
 - [Banner](Banner)
 
 **Middlewares**
-- [RouteChange](route-change)
+- [RouteChange](RouteChange)
