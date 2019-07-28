@@ -12,5 +12,5 @@
 - EodiroDialog
 
 **Store**
-- main
+- index
 - banner
