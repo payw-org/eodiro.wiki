@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**Terms**
+**[Terms](Terms)**
 
 **Components**
 - Cushion
