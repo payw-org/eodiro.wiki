@@ -10,3 +10,7 @@
 
 **Plugins**
 - EodiroDialog
+
+**Store**
+- main
+- banner
