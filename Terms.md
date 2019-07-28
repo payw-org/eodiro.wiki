@@ -33,3 +33,36 @@ const routeMap = {
   ...
 }
 ```
+
+
+## Page Component Name
+
+All the Vue components under `pages` directory should have their own **_unique_** name to be properly cached.
+
+```javascript
+export default {
+  name: 'home'
+}
+```
+
+
+## Page Depth
+
+[`route-change`](RouteChange) middleware uses it to determine the route direction.
+
+| Direction | Condition |
+| -- | -- |
+| forward | from depth < to depth |
+| backward | from depth > to depth |
+
+### Declaration
+
+Page depths are declared in the page component's meta. Here is an example.
+
+```javascript
+export default {
+  meta: {
+    depth: 3 // home(index) is 0
+  }
+}
+```
