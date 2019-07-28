@@ -24,12 +24,16 @@ Router caches the components included in the previous pages you've been to and r
 Since the Banner is a globally shared single component, it's not easy to transform and revert the position without a trade-off where it sometimes flickers while changing its `position`, `top` and `transform` attributes immediately. So we added another Banner component which looks the same as the original one. We call it **Banner Fax**. It doesn't include the Tiles to prevent wasting energy and to improve the performance.
 
 ### Life Cycle
-1. Show Banner Fax
-2. Hide Banner
-3. Calculate the movement
-4. Animate Banner Fax
-5. Show Banner
-6. Hide Banner Fax
+1. Trigger transition at [`route-change`](route-change)
+2. Show Banner Fax
+3. Hide Banner
+4. Calculate the movement
+5. Shift Banner Fax
+6. Show Banner after page loads
+7. Hide Banner Fax
+
+`2 ~ 5` run at Banner Fax component and `6 ~ 7` run at [EodiroPageBase](EodiroPageBase).
+
 
 
 ## Navigation
