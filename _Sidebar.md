@@ -3,8 +3,8 @@
 **[Terms](Terms)**
 
 **Components**
-- Cushion
 - [Banner](Banner)
+- Cushion
 - [EodiroPageBase](EodiroPageBase)
 
 **Middleware**
