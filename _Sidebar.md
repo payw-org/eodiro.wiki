@@ -1,8 +1,12 @@
 **[Home](Home)**
 
 **Components**
-- [EodiroPageBase](EodiroPageBase)
+- Cushion
 - [Banner](Banner)
+- [EodiroPageBase](EodiroPageBase)
 
 **Middlewares**
 - [RouteChange](RouteChange)
+
+**Plugins**
+- EodiroDialog
