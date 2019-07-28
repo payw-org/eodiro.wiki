@@ -24,7 +24,7 @@ Router caches the components included in the previous pages you've been to and r
 Since the Banner is a globally shared single component, it's not easy to transform and revert the position without a trade-off where it sometimes flickers while changing its `position`, `top` and `transform` attributes immediately. So we added another Banner component which looks the same as the original one. We call it **Banner Fax**. It doesn't include the Tiles to prevent wasting energy and to improve the performance.
 
 ### Life Cycle
-1. Trigger transition at [`route-change`](route-change)
+1. Trigger transition at [`route-change`](RouteChange) middleware
 2. Show Banner Fax
 3. Hide Banner
 4. Calculate the movement
