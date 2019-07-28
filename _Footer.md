@@ -1,3 +1,1 @@
-<p align="justify">
-Copyright ©️ 2019 PAYW
-</p>
+Copyright ©️ 2019 PAYW | [Contact](mailto:contact@payw.org)
