@@ -1,3 +1,5 @@
+**[Home](Home)**
+
 **Components**
 - [EodiroPageBase](EodiroPageBase)
 - [Banner](Banner)
