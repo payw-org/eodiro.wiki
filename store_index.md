@@ -11,5 +11,5 @@ It contains basic states, mutations, actions and getters related to eodiro app i
 | `prevPath` | `String` | `""` | Previous page's route name based on the `routeMap`. |
 | `cachedComponents` | `Array<String>` | `[]` | Caches pages' components using `routeMap` to be also used in `keep-alive` attributes of `<nuxt />` and `<nuxt-child />`. |
 | `routeDirection` | `String` | `""` | `"forward"` or `"backward"` |
-| `currentAppName` | `String` | `""` | eodiro's current app name. |
+| `currentAppName` | `String` | `""` | eodiro's current app name. [See more](Terms/#appname) about the AppName. |
 | `appList` | `Array<String>` | `[...]` | eodiro's app name list. |
