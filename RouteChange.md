@@ -5,5 +5,5 @@ This middleware runs every time the route changes. It does a few simple jobs lis
 - Detect page reload(first load).
 - Determine the route changing direction.
 - Cache page components.
-- Fetch and store [appName]() from page's meta.
+- Fetch and store [AppName](Terms/#appname) from page's meta.
 - Trigger [Banner Fax](Banner/#banner-fax) transition.
