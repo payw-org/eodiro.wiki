@@ -5,7 +5,7 @@
 - [Banner](Banner)
 - [EodiroPageBase](EodiroPageBase)
 
-**Middlewares**
+**Middleware**
 - [RouteChange](RouteChange)
 
 **Plugins**
