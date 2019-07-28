@@ -8,7 +8,7 @@ Apps indicate top level functions listed in the eodiro's home page, including ho
 - home
 - preferences
 - vacant
-- class
+- searchClass
 - meal
 - review
 - donation
