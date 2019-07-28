@@ -1,4 +1,4 @@
-Every Vue component in `pages` directory should extends this component. It includes some common functionalities which are essential across the whole app.
+> **_NOTE:_** Every Vue component in `pages` directory should extends this component because it includes some common functionalities which are essential across the whole app.
 
 ## Remembering Scroll Position
 It stores a cached page's last scroll position in `$options.meta.lastScrollPosition`.
