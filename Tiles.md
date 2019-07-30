@@ -7,7 +7,7 @@ Tiles Component has some css dependencies.
 * Rem is specified as 85%, 110% and 130% where width boundaries are 700px and 1400px.
 * Banner parent componet of Tiles has 40vh height.
 
-If you want to modify dependent variables, you may change these options.
+If you want to modify dependent variables, there are these options.
 
 ```javascript
 const heightParentCompoent = 40/100
