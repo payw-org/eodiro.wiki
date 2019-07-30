@@ -2,7 +2,7 @@
 A heart of identities of eodiro. It automatically generates the precise number of tiles by calculating the size of the Banner. Only visible at home.
 
 ## Dependencies
-Tiles Component has some css dependencies.
+Tiles component has some css dependencies.
 * There must be no scrollbar.
 * Rem is specified as 85%, 110% and 130% where width boundaries are 700px and 1400px.
 * Banner parent componet of Tiles has 40vh height.
