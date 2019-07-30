@@ -19,4 +19,4 @@ A **_sentinel_** element exists globally at a suitable distance from the top rel
 
 
 ## Navigation
-Pressing go back button in the navigation bar included in the Banner acts different from browser's go back button. If you start using the app from home and navigate through pages without any interception or reload, they work the same. But the go back button in the navigation always redirect to the proper page defined in the [`routeMap`]().
+Pressing go back button in the navigation bar included in the Banner acts different from browser's go back button. If you start using the app from home and navigate through pages without any interception or reload, they work the same. But the go back button in the navigation always redirect to the proper page defined in the [`routeMap`](Terms/#routemap).
