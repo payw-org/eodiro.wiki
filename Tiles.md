@@ -3,6 +3,14 @@ A heart of identities of eodiro. It automatically generates the precise number o
 
 ## Dependency
 Tiles Component has some css dependency.
-* There is no scrollbar.
+* There must be no scrollbar.
 * Rem is specified as 85%, 110% and 130% where width boundaries are 700px and 1400px.
 * Banner parent componet of Tiles has 40vh height.
+
+If you want to modify dependency variables, Set only these variables.
+
+
+      const heightParentCompoent = 40/100
+      const remRatioMoreThan1400 = 1.3
+      const remRatioMoreThan700 = 1.1
+      const remRatioUnder700 = 0.85
