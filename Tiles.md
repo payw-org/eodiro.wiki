@@ -10,7 +10,7 @@ Tiles Component has some css dependencies.
 If you want to modify dependent variables, there are these options.
 
 ```javascript
-const heightParentCompoent = 40/100
+const heightParentComponent = 40/100
 const remRatioMoreThan1400 = 1.3
 const remRatioMoreThan700 = 1.1
 const remRatioUnder700 = 0.85
