@@ -6,14 +6,16 @@
 ## Tiles
 A heart of identities of eodiro. It automatically generates the precise number of tiles by calculating the size of the Banner. Only visible at home.
 
+For more information, visit [Tiles](Tiles) wiki page.
+
 ## Mini Mode
+<img width="1276" alt="Screen Shot 2019-07-30 at 11 07 13 AM" src="https://user-images.githubusercontent.com/19797697/62095165-836b0180-b2ba-11e9-81e2-1626becf5ddb.png">
 
-
-Chilren pages, the page components inside `<nuxt-child></nuxt-child>` for example, use **_mini mode_**
+[Apps](Terms/#app) pages which are scrolled down and all the chilren pages under the Apps use **_mini mode_** to deliver users a more simple and tidy experience.
 
 ### intersectionObserver and Sentinel
 
-A **_sentinel_** element exists globally at a suitable distance from the top relative to the Banner. Whenever it appears and disappears, an intersectionObserver observes its visibility and toggles the
+A **_sentinel_** element exists globally at a suitable distance from the top relatively to the Banner. Whenever it appears and disappears, an [intersectionObserver](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) observes its visibility and toggles a mode.
 
 
 ## Navigation
