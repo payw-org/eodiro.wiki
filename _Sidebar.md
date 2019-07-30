@@ -6,6 +6,7 @@
 - [Banner](Banner)
 - Cushion
 - [EodiroPageBase](EodiroPageBase)
+- [Tiles](Tiles)
 
 **Middleware**
 - [RouteChange](RouteChange)
