@@ -4,12 +4,13 @@
 
 **Design Guidelines**
 
+**[UI Components](UI-Components)**
+
 **Components**
 - [Banner](Banner)
 - Cushion
 - [EodiroPageBase](EodiroPageBase)
 - [Tiles](Tiles)
-- [UI Components](UI-Components)
 
 **Middleware**
 - [RouteChange](RouteChange)
