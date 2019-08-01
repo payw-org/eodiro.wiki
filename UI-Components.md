@@ -6,7 +6,7 @@
 
 ```html
 <template>
-  <eodiro-button></eodiro-button>
+  <eodiro-button>Click Me</eodiro-button>
 </template>
 ```
 ```js
