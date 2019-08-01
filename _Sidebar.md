@@ -2,7 +2,7 @@
 
 **[Terms](Terms)**
 
-**Design Guidelines**
+**[Design Guidelines](Design-Guidelines)**
 
 **[UI Components](UI-Components)**
 
