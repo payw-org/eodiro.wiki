@@ -6,7 +6,7 @@
 
 ```html
 <template>
-  <eodiro-button @click=""></eodiro-button>
+  <eodiro-button></eodiro-button>
 </template>
 ```
 ```js
@@ -25,19 +25,21 @@ export default {
 
 ```html
 <template>
-  <eodiro-input />
+  <eodiro-input v-model="value" />
 </template>
 ```
 ```js
 import { EodiroInput } from '~/components/ui'
 
 export default {
-  components: { EodiroInput }
+  components: { EodiroInput },
+  data() {
+    value: ''
+  }
 }
 ```
 
 ### Events
-- `@input`
 - `@keydown`
 - `@keyup`
 - `@keypress`
@@ -47,19 +49,21 @@ export default {
 
 ```html
 <template>
-  <eodiro-textarea></eodiro-textarea>
+  <eodiro-textarea v-model="content" />
 </template>
 ```
 ```js
 import { EodiroTextarea } from '~/components/ui'
 
 export default {
-  components: { EodiroTextarea }
+  components: { EodiroTextarea },
+  data() {
+    content: ''
+  }
 }
 ```
 
 ### Events
-- `@input`
 - `@keydown`
 - `@keyup`
 - `@keypress`
