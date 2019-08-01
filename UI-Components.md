@@ -1,4 +1,4 @@
-**eodiro UI Components** is a set of reusable components to be used instead of original HTML tags. It gives you much faster, unified and flexible development experience.
+**eodiro UI Components** is a set of reusable Vue components to be used instead of original HTML tags. It gives you much faster, unified and flexible development experience.
 
 - [EodiroButton](#eodirobutton)
 
