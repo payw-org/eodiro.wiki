@@ -9,13 +9,7 @@
 - Cushion
 - [EodiroPageBase](EodiroPageBase)
 - [Tiles](Tiles)
-
-**UI Components**
-   - Box
-   - Interactive
-      - EodiroButton
-      - EodiroInput
-      - EodiroTextArea
+- [UI Components](UI-Components)
 
 **Middleware**
 - [RouteChange](RouteChange)
