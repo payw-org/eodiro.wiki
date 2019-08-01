@@ -4,10 +4,6 @@
 
 ## EodiroButton
 
-### Migrating
-Replace HTML `<button></button>` with `<eodiro-button></eodiro-button>`.
-
-### Example
 ```html
 <template>
   <eodiro-button @click=""></eodiro-button>
@@ -23,3 +19,47 @@ export default {
 
 ### Events
 - `@click`
+
+
+## EodiroInput
+
+```html
+<template>
+  <eodiro-input />
+</template>
+```
+```js
+import { EodiroInput } from '~/components/ui'
+
+export default {
+  components: { EodiroInput }
+}
+```
+
+### Events
+- `@input`
+- `@keydown`
+- `@keyup`
+- `@keypress`
+
+
+## EodiroTextarea
+
+```html
+<template>
+  <eodiro-textarea></eodiro-textarea>
+</template>
+```
+```js
+import { EodiroTextarea } from '~/components/ui'
+
+export default {
+  components: { EodiroTextarea }
+}
+```
+
+### Events
+- `@input`
+- `@keydown`
+- `@keyup`
+- `@keypress`
