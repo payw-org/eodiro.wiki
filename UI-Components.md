@@ -1,6 +1,4 @@
-**eodiro UI Components** is a set of reusable components to give you much faster, unified and flexible development experience.
-
-> **_NOTE:_** You must use these UI components instead of raw HTML tags.
+**eodiro UI Components** is a set of reusable components to be used instead of original HTML tags. It gives you much faster, unified and flexible development experience.
 
 - [EodiroButton](#eodirobutton)
 
