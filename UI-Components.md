@@ -5,10 +5,14 @@
 - [EodiroButton](#eodirobutton)
 
 ## EodiroButton
+
+### Migrating
 Replace HTML `<button></button>` with `<eodiro-button></eodiro-button>`.
+
+### Example
 ```html
 <template>
-  <eodiro-button></eodiro-button>
+  <eodiro-button @click=""></eodiro-button>
 </template>
 ```
 ```js
