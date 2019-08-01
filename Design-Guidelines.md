@@ -1,0 +1,1 @@
+Follow these guidelines when you develop, design or modify new pages.
