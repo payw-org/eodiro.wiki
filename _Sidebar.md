@@ -16,7 +16,7 @@
 - [RouteChange](RouteChange)
 
 **Plugins**
-- EodiroDialog
+- [EodiroDialog](EodiroDialog)
 
 **Store**
 - [index](store_index)
