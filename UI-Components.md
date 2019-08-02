@@ -7,11 +7,13 @@
   - [EodiroInput](#eodiroinput)
   - [EodiroTextarea](#eodirotextarea)
 
-- Box
-  - EodiroBoxContainer
-  - EodiroBoxItem
+- Blocks
+  - EodiroBlockContainer
+  - EodiroBlockItem
 
 ---
+
+# Interactions
 
 ## EodiroButton
 
@@ -30,8 +32,6 @@ export default {
 
 ### Events
 - `@click`
-
----
 
 ## EodiroInput
 
@@ -56,8 +56,6 @@ export default {
 - `@keyup`
 - `@keypress`
 
----
-
 ## EodiroTextarea
 
 ```html
@@ -80,3 +78,63 @@ export default {
 - `@keydown`
 - `@keyup`
 - `@keypress`
+
+# Blocks
+
+## EodiroBlockContainer
+
+This component creates a grid container for multiple `EodiroBlockItem`.
+
+```html
+<eodiro-block-container>
+  <eodiro-block-item></eodiro-block-item>
+</eodiro-block-container>
+```
+```js
+import { EodiroBlockContainer, EodiroBlockItem } from '~/components/ui/block/EodiroBlockContainer.vue
+
+export default {
+  components: { EodiroBlockContainer, EodiroBlockItem }
+}
+```
+
+## EodiroBlockItem
+
+Use it with `EodiroBlockContainer`.
+
+```html
+<eodiro-block-container>
+  <eodiro-block-item></eodiro-block-item>
+</eodiro-block-container>
+```
+```js
+import { EodiroBlockContainer, EodiroBlockItem } from '~/components/ui/block/EodiroBlockContainer.vue
+
+export default {
+  components: { EodiroBlockContainer, EodiroBlockItem }
+}
+```
+
+### Slots
+- `icon`: You can add an icon to a block item.
+- `content`
+
+**Examples**
+```html
+<eodiro-block-item>
+  <template v-slot:icon>
+    <!-- you should include a classname 'icon' -->
+    <span class="icon my-icon"></span>
+  </template>
+
+  <template v-slot:content>
+    My Block Item
+  </template>
+</eodiro-block-item>
+```
+```scss
+.my-icon {
+  background-image: '~assets/icon.svg';
+}
+```
+
