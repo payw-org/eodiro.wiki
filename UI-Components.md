@@ -91,7 +91,10 @@ This component creates a grid container for multiple `EodiroBlockItem`.
 </eodiro-block-container>
 ```
 ```js
-import { EodiroBlockContainer, EodiroBlockItem } from '~/components/ui/block/EodiroBlockContainer.vue
+import {
+  EodiroBlockContainer,
+  EodiroBlockItem
+} from '~/components/ui/block/EodiroBlockContainer.vue
 
 export default {
   components: { EodiroBlockContainer, EodiroBlockItem }
@@ -108,7 +111,10 @@ Use it with `EodiroBlockContainer`.
 </eodiro-block-container>
 ```
 ```js
-import { EodiroBlockContainer, EodiroBlockItem } from '~/components/ui/block/EodiroBlockContainer.vue
+import {
+  EodiroBlockContainer,
+  EodiroBlockItem
+} from '~/components/ui/block/EodiroBlockContainer.vue
 
 export default {
   components: { EodiroBlockContainer, EodiroBlockItem }
