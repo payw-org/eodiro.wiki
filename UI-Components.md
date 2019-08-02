@@ -17,6 +17,8 @@
 
 ## EodiroButton
 
+> EodiroButton's height is `3rem`. So if you wish to add an icon, its height should not exceed the height.
+
 ```html
 <template>
   <eodiro-button>Click Me</eodiro-button>
