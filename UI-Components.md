@@ -8,8 +8,8 @@
   - [EodiroTextarea](#eodirotextarea)
 
 - Blocks
-  - EodiroBlockContainer
-  - EodiroBlockItem
+  - [EodiroBlockContainer](#eodiroblockcontainer)
+  - [EodiroBlockItem](#eodiroblockitem)
 
 ---
 
