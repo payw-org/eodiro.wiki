@@ -8,7 +8,6 @@
 
 **Components**
 - [Banner](Banner)
-- Cushion
 - [EodiroPageBase](EodiroPageBase)
 - [Tiles](Tiles)
 
