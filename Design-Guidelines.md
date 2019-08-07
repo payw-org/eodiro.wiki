@@ -6,7 +6,7 @@ Nuxt.js has a notion of **_layouts_**. You can just consider it as an `App.vue` 
 
 ![iPhone SE](https://user-images.githubusercontent.com/19797697/62354100-115b1c80-b547-11e9-9978-5b2059f9c9f7.png)
 
-Padding, margin, width, max-width and all other style attributes are already defined, so you don't have to think about them when you developing new pages. You can customize them by styling the root element of a component.
+Padding, margin, width, max-width and all other style attributes are already defined, so you don't have to think about them when you develop new pages. You can customize them by styling the root element of a component.
 
 
 ## Responsive Design
@@ -46,3 +46,15 @@ class | corresponding tag | example
 
 
 ## Spacing
+If you want to apply some gaps between elements you should include `@mixin gap` and put all the properties inside it.
+
+You must you a variable named `$gap`. Just easily think of it as a placeholder. `$gap` will be replaced by default values. If you want to apply more or less gaps, multiply `$gap`.
+
+```scss
+.my-element {
+  @include gap {
+    margin-top: $gap;
+    margin-right: $gap * 2;
+  }
+}
+```
