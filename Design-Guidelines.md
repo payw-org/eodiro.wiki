@@ -43,18 +43,31 @@ class | corresponding tag | example
 
 
 ## Borders
+### @mixin separator
+Use this mixin when you add separators. See the example below.
 
 
 ## Spacing
+### @mixin gap
 If you want to apply some gaps between elements you should include `@mixin gap` and put all the properties inside it.
 
-You must you a variable named `$gap`. Just easily think of it as a placeholder. `$gap` will be replaced by default values. If you want to apply more or less gaps, multiply `$gap`.
+You must you a variable named `$gap`. Just easily think of it as a placeholder. `$gap` will be replaced by default values. You can customized value for $gap by passing an argument to the mixin.
+
+**Examples**
 
 ```scss
 .my-element {
   @include gap {
     margin-top: $gap;
     margin-right: $gap * 2;
+  }
+}
+
+.my-element2 {
+  @include gap(2rem) { // $gap will be replaced by 2rem
+    padding: $gap;
+    display: grid;
+    grid-gap: $gap;
   }
 }
 ```
