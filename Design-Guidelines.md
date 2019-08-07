@@ -51,7 +51,7 @@ Use this mixin when you add separators. See the example below.
 ### @mixin gap
 If you want to apply some gaps between elements you should include `@mixin gap` and put all the properties inside it.
 
-You must you a variable named `$gap`. Just easily think of it as a placeholder. `$gap` will be replaced by default values. You can customized value for $gap by passing an argument to the mixin.
+You must use a variable named `$gap`. Just easily think of it as a placeholder. `$gap` will be replaced by default values. You can customized value for $gap by passing an argument to the mixin.
 
 **Examples**
 
