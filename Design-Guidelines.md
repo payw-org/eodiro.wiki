@@ -14,24 +14,10 @@ Only use `rem` when you define a size. The `rem`ed size will automatically chang
 
 ## Typography
 ### Headings
-Only use `h1 ~ h3` when you create titles or headings. Don't use `h4 ~ h6`. If you want to apply headings' styles to other tags, add a classname corresponding to each tag.
-
-**Headings on other elements**
-
-class | corresponding tag | example
--- | -- | --
-`.heading1` | `<h1></h1>` | `<div class="heading1"></div>`
-`.heading2` | `<h2></h2>` | `<div class="heading2"></div>`
-`.heading3` | `<h3></h3>` | `<div class="heading3"></div>`
+Only use `h1 ~ h3` when you create titles or headings. Don't use `h4 ~ h6`.
 
 ### Paragraph
 You can simply use `p` tags to create paragraphs.
-
-**Paragraph on other elements**
-
-class | corresponding tag | example
--- | -- | --
-`.paragraph` | `<p></p>` | `<div class="paragraph"></div>`
 
 ## Colors
 
@@ -51,7 +37,7 @@ Use this mixin when you add separators. See the example below.
 ### @mixin gap
 If you want to apply some gaps between elements you should include `@mixin gap` and put all the properties inside it.
 
-You must use a variable named `$gap`. Just easily think of it as a placeholder. `$gap` will be replaced by default values. You can customized value for $gap by passing an argument to the mixin.
+You must use a variable named `$gap`. Just easily think of it as a placeholder. `$gap` will be replaced by default values. You can use customized value for $gap by passing an argument to the mixin.
 
 **Examples**
 
