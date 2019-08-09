@@ -3,123 +3,121 @@
 ---
 
 - Interactions
-  - [EodiroButton](#eodirobutton)
-  - [EodiroInput](#eodiroinput)
-  - [EodiroTextarea](#eodirotextarea)
+  - [Button](#button)
+  - [Input](#input)
+  - [Textarea](#textarea)
+
+- Layouts
+  - [Grid](#grid)
 
 - Blocks
-  - [EodiroBlockContainer](#eodiroblockcontainer)
-  - [EodiroBlockItem](#eodiroblockitem)
+  - [MenuBlock](#menublock)
+  - [Accordion](#accordion)
 
 ---
 
-# Interactions
+# Forms
 
-## EodiroButton
+## Button
 
-> EodiroButton's height is `3rem`. So if you wish to add an icon, its height should not exceed the height.
+> Button's height is `3rem`. So if you wish to add an icon, its height should not exceed the height.
 
 ```html
-<template>
-  <eodiro-button>Click Me</eodiro-button>
-</template>
+<Button>Click Me</Button>
 ```
 ```js
-import { EodiroButton } from '~/components/ui'
+import { Button } from '~/components/ui'
 
 export default {
-  components: { EodiroButton }
+  components: { Button }
 }
 ```
 
 ### Events
 - `@click`
 
-## EodiroInput
+## Input
 
 ```html
-<template>
-  <eodiro-input v-model="value" />
-</template>
+<Input v-model="value" />
 ```
 ```js
-import { EodiroInput } from '~/components/ui'
+import { Input } from '~/components/ui'
 
 export default {
-  components: { EodiroInput },
+  components: { Input },
   data() {
     value: ''
   }
 }
 ```
 
+### Bindings
+- `v-model`
+
 ### Events
 - `@keydown`
 - `@keyup`
 - `@keypress`
 
-## EodiroTextarea
+## Textarea
 
 ```html
-<template>
-  <eodiro-textarea v-model="content" />
-</template>
+<Textarea v-model="content" />
 ```
 ```js
-import { EodiroTextarea } from '~/components/ui'
+import { Textarea } from '~/components/ui'
 
 export default {
-  components: { EodiroTextarea },
+  components: { Textarea },
   data() {
     content: ''
   }
 }
 ```
 
+### Bindings
+- `v-model`
+
 ### Events
 - `@keydown`
 - `@keyup`
 - `@keypress`
 
-# Blocks
 
-## EodiroBlockContainer
+# Layouts
 
-This component creates a grid container for multiple `EodiroBlockItem`.
+## Grid
+
+This component creates a grid container.
 
 ```html
-<eodiro-block-container>
-  <eodiro-block-item></eodiro-block-item>
-</eodiro-block-container>
+<Grid></Grid>
 ```
 ```js
-import {
-  EodiroBlockContainer,
-  EodiroBlockItem
-} from '~/components/ui/block/EodiroBlockContainer.vue
+import { Grid } from '~/components/ui
 
 export default {
-  components: { EodiroBlockContainer, EodiroBlockItem }
+  components: { Grid }
 }
 ```
 
-## EodiroBlockItem
 
-Use it with `EodiroBlockContainer`.
+
+# Blocks
+
+## MenuBlock
+
+It creates general right-arrowed menu block item.
 
 ```html
-<eodiro-block-container>
-  <eodiro-block-item></eodiro-block-item>
-</eodiro-block-container>
+<MenuBlock></MenuBlock>
 ```
 ```js
-import {
-  EodiroBlockContainer,
-  EodiroBlockItem
-} from '~/components/ui/block/EodiroBlockContainer.vue
+import { MenuBlock } from '~/components/ui
 
 export default {
-  components: { EodiroBlockContainer, EodiroBlockItem }
+  components: { MenuBlock }
 }
 ```
 
@@ -129,7 +127,7 @@ export default {
 
 **Examples**
 ```html
-<eodiro-block-item>
+<MenuBlock>
   <template v-slot:icon>
     <!-- you should include a classname 'icon' -->
     <span class="icon my-icon"></span>
@@ -138,7 +136,7 @@ export default {
   <template v-slot:content>
     My Block Item
   </template>
-</eodiro-block-item>
+</MenuBlock>
 ```
 ```scss
 .my-icon {
@@ -146,3 +144,34 @@ export default {
 }
 ```
 
+## Accordion
+
+It is a collapsable(foldable) block element.
+
+```html
+<Accordion></Accordion>
+```
+```js
+import { Accordion } from '~/components/ui
+
+export default {
+  components: { Accordion }
+}
+```
+
+### Slots
+- `face`
+- `content`
+
+**Examples**
+```html
+<Accordion>
+  <template v-slot:face>
+    <h3>Always shown</h3>
+  </template>
+
+  <template v-slot:content>
+    <p>Accordion content</p>
+  </template>
+</Accordion>
+```
