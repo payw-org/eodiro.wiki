@@ -16,7 +16,7 @@ For more information, visit [Tiles](Tiles) wiki page.
 ### intersectionObserver and Sentinel
 A **_sentinel_** element exists globally at a suitable distance from the top relatively to the Banner. Whenever it appears and disappears, an [intersectionObserver](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) observes its visibility and toggles a mode.
 
-### How to apply mini mode?
+### How to apply forced mini mode?
 You have to set an object key `bannerMode` to `'mini'` inside the chilren pages.
 
 ```javascript
