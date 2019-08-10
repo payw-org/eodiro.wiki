@@ -93,7 +93,7 @@ export default {
 
 ### Grid
 
-This component creates a grid container.
+This component creates a grid container. Children items will be automatically wrapped down to next lines when they reach the minimum width.
 
 ```html
 <Grid></Grid>
@@ -105,6 +105,12 @@ export default {
   components: { Grid }
 }
 ```
+
+**Attributes**
+
+Attribute | Values | Description
+--|--|--
+`proportion` | `"small" | "medium" | "large"` | Decides grid minimum size. Passing nothing equals to "medium".
 
 ## Blocks
 
