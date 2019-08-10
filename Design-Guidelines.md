@@ -1,3 +1,9 @@
+## Import
+
+```scss
+@import '~/assets/styles/scss/main.scss';
+```
+
 ## Layouts
 
 ### default.vue
@@ -8,76 +14,162 @@ Nuxt.js has a notion of **_layouts_**. You can just consider it as an `App.vue` 
 
 Padding, margin, width, max-width and all other style attributes are already defined, so you don't have to think about them when you develop new pages. You can customize them by styling the root element of a component.
 
+**Variables**
+
+Name | Value | Description
+--|--|--
+`$master-content-max-width` | `70rem` | Max width of master content.
+`$master-content-top-gap` | `2rem` | Gap from the banner.
+`$master-content-bottom-gap` | `8rem` | Gap from the bottom.
 
 ## Responsive Design
 Only use `rem` when you define a size. The `rem`ed size will automatically change based on devices' viewport width.
 
+**Variables**
+
+Name | Value | Description
+--|--|--
+`$width-step--1` | `700px` | If the viewport width is smaller than this, consider it as mobile environment.
+`$width-step--2` | `1400px` | Larger screen needs larger UI.
+
+**Mixins**
+
+> There are few useful/handy mixins when you design responsive layouts.
+
+Mixin | Description
+--|--
+`@mixin smaller-than($width) { ... }` | Shortcut of `@media only screen and (max-width: $width) {}`.
+`@mixin larger-than($width) { ... }` | Shortcut of `@media only screen and (min-width: $width) {}`.
+`@mixin on-mobile { ... }` | When the viewport width is smaller than `$width-step--1`.
+
 ## Typography
-### Headings
-Use `h1 ~ h3` when you create titles or headings. Don't use `h4 ~ h6`. It also means that you should not make any circumstance that requires `h4 ~ h6`.
+
+**Headings**
+
+```html
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+```
+
+Don't use `h4 ~ h6`. It also means that you should not make any circumstance that requires `h4 ~ h6`.
 
 > **_NOTE:_** Do not use them just to make text bold or big. Use other tags for that.
 
-### Paragraph
-You can simply use `p` tags to create paragraphs.
+**Paragraph**
+
+```html
+<p>Paragraph</p>
+```
+
+**Mixins**
+
+> By default, tags have their own styles like font weight, font size or line height. But you can apply different styles of other types of typography with mixins.
+
+Mixin | Description
+--|--
+`@mixin heading1` | Applies `h1` style.
+`@mixin heading2` | Applies `h2` style.
+`@mixin heading3` | Applies `h3` style.
+`@mixin paragraph` | Applies `p` style.
+
+### 
 
 ## Colors
-### Variables
-Use `#fff` and `#000` for white and black. Don't use `white` or `black` directly on any color property.
 
-**Basic**
+> **_NOTE:_** Use mixins instead of using variables directly.
 
-name | value | description
+### White and Black
+Use `#fff` and `#000` for white and black. Don't use `white` or `black` directly on any other color properties.
+
+### Dark Mode
+Most of the time you won't need to define styles for dark mode since all mixins support it out of the box. However, if you wish to create your own styles for dark mode there is a simple way to achieve it. All the styles you write is for light mode as default.
+
+Mixin | Description
+--|--
+`@mixin dark-mode { ... }` | Insert dark mode style inside the curly braces.
+
+### Chromatic Colors
+
+**Variables**
+
+Name | Value | Description
 --|--|--
-`$base-white` | `#f8f8f8` | Softly dimmed white color for texts.
-`$base-white-blue` | `#f5f6f8` | Slightly bluish white color for elements fill.
-`$base-black` | `#222` | Softly dimmed black color for texts.
-`$base-black-soft` | `#1f1f1f` | Black color for elements fill.
-`$base-gray` | `#949494` | Gray color that looks great on both light mode and dark mode.
-
-**Chroma**
-
-name | value | description
---|--|--
-`$c-step--4` | `#ff3852` | This is a primary color across the entire system.
-
-**Translucent**
-
-Use these colors to make distinctive area on another elements.
-
-name | value | description
---|--|--
-`$t-white` | `rgba(#fff, 0.05)` | Translucent white for light mode.
-`$t-black` | `rgba(#000, 0.05)` | Translucent black for dark mode.
+`$c-step--4` | `#ff3852` | A primary color across the entire system.
 
 ### Background Colors
-mixin | default | dark mode
+
+**Variables**
+
+Name | Value | Description
+--|--|--
+`$base-white-blue` | `#f5f6f8` | Slightly bluish white color for elements fill.
+`$base-black-soft` | `#1f1f1f` | Black color for elements fill.
+
+**Mixins**
+
+Mixin | Light Mode | Dark Mode
 --|--|--
 `@mixin bg` | `#fff` | `#000`
 `@mixin bg-inverted` | `#000` | `#fff`
 `@mixin elm-fill` | `$base-white-blue` | `$base-black-soft`
 `@mixin elm-fill-inverted` | `$base-black-soft` | `$base-white-blue`
 
+### Translucently Layered Colors
+
+> Use these colors to add distinctive areas onto another elements.
+
+**Variables**
+
+Name | Value | Description
+--|--|--
+`$t-white` | `rgba(#fff, 0.05)` | Translucent white for light mode.
+`$t-black` | `rgba(#000, 0.05)` | Translucent black for dark mode.
+
+**Mixins**
+
+Mixin | Light Mode | Dark Mode
+--|--|--
+`@mixin overlay` | `$t-white` | `$t-black`
+`@mixin overlay-inverted` | `$t-black` | `$t-white`
+
 ### Text Colors
-mixin | default | dark mode
+
+**Variables**
+
+Name | Value | Description
+--|--|--
+`$base-black` | `#222` | Softly dimmed black color for texts.
+`$base-white` | `#f8f8f8` | Softly dimmed white color for texts.
+`$base-gray` | `#949494` | Gray color that looks great on both light mode and dark mode.
+
+**Mixins**
+
+Mixin | Light Mode | Dark Mode
 --|--|--
 `@mixin text-color` | `$base-black` | `$base-white`
 `@mixin text-color-inverted` | `$base-white` | `$base-black`
 
-### Dark Mode
-Most of the time you won't need to define styles for dark mode since all mixins support it out of the box. However, if you wish to create your own styles for dark mode there is a simple way to achieve it.
-
-mixin | description
---|--
-`mixin @dark-mode {}` | Insert dark mode style inside the curly braces.
-
 ## Borders
 
-mixin | description
+Mixin | Description
 --|--
-`@mixin separator` | 
+`@mixin separator` | Include this after defining a minimum requirements.
 
+**Examples**
+```scss
+.elm {
+  border-bottom: solid; // you can set minimum
+  @include separator; // it will override border width and color
+}
+```
 
 ## Spacing
-### $posh-gap
-When you apply gaps between elements. Use `$posh-gap`.
+
+**Variables**
+
+Name | Value | Description
+--|--|--
+`$slight-gap` | `0.5rem` | Between contents which are densely positioned.
+`$gentle-gap` | `1rem` | Block level element's padding or between contents inside of it.
+`$posh-gap` | `1.35rem` | Between block level elements.
