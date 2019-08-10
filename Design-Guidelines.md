@@ -83,7 +83,7 @@ Mixin | Description
 Use `#fff` and `#000` for white and black. Don't use `white` or `black` directly on any other color properties.
 
 ### Dark Mode
-Most of the time you won't need to define styles for dark mode since all mixins support it out of the box. However, if you wish to create your own styles for dark mode there is a simple way to achieve it. All the styles you write is for light mode as default.
+Most of the time you won't need to define styles for dark mode since all mixins support it out of the box. However, if you wish to create your own styles for dark mode there is a simple way to achieve this. All the styles you wrote is for light mode as default.
 
 Mixin | Description
 --|--
