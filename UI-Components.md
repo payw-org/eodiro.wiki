@@ -2,8 +2,10 @@
 
 ---
 
-- Interactions
+- Basic
   - [Button](#button)
+
+- Form
   - [Input](#input)
   - [Textarea](#textarea)
 
@@ -16,9 +18,9 @@
 
 ---
 
-# Forms
+## Basic
 
-## Button
+### Button
 
 > Button's height is `3rem`. So if you wish to add an icon, its height should not exceed the height.
 
@@ -33,10 +35,12 @@ export default {
 }
 ```
 
-### Events
+**Events**
 - `@click`
 
-## Input
+## Form
+
+### Input
 
 ```html
 <Input v-model="value" />
@@ -52,15 +56,15 @@ export default {
 }
 ```
 
-### Bindings
+**Bindings**
 - `v-model`
 
-### Events
+**Events**
 - `@keydown`
 - `@keyup`
 - `@keypress`
 
-## Textarea
+### Textarea
 
 ```html
 <Textarea v-model="content" />
@@ -76,18 +80,18 @@ export default {
 }
 ```
 
-### Bindings
+**Bindings**
 - `v-model`
 
-### Events
+**Events**
 - `@keydown`
 - `@keyup`
 - `@keypress`
 
 
-# Layouts
+## Layouts
 
-## Grid
+### Grid
 
 This component creates a grid container.
 
@@ -102,11 +106,9 @@ export default {
 }
 ```
 
+## Blocks
 
-
-# Blocks
-
-## MenuBlock
+### MenuBlock
 
 It creates general right-arrowed menu block item.
 
@@ -121,7 +123,7 @@ export default {
 }
 ```
 
-### Slots
+**Slots**
 - `icon`: You can add an icon to a block item.
 - `content`
 
@@ -144,7 +146,7 @@ export default {
 }
 ```
 
-## Accordion
+### Accordion
 
 It is a collapsable(foldable) block element.
 
@@ -159,7 +161,7 @@ export default {
 }
 ```
 
-### Slots
+**Slots**
 - `face`
 - `content`
 
