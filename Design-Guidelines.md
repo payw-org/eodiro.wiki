@@ -4,6 +4,17 @@
 @import '~/assets/styles/scss/main.scss';
 ```
 
+---
+
+- [Layouts](#layouts)
+- [Responsive Design](#responsive-design)
+- [Typography](#typography)
+- [Colors](#colors)
+- [Borders](#borders)
+- [Spacing](#spacing)
+
+---
+
 ## Layouts
 
 ### default.vue
