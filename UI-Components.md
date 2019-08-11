@@ -13,7 +13,7 @@
   - [Grid](#grid)
 
 - Blocks
-  - [MenuBlock](#menublock)
+  - [ArrowBlock](#menublock)
   - [Accordion](#accordion)
 
 ---
@@ -124,20 +124,26 @@ Attribute | Values | Description
 
 ## Blocks
 
-### MenuBlock
+### ArrowBlock
 
 It creates general right-arrowed menu block item.
 
 ```html
-<MenuBlock></MenuBlock>
+<ArrowBlock></ArrowBlock>
 ```
 ```js
-import { MenuBlock } from '~/components/ui
+import { ArrowBlock } from '~/components/ui
 
 export default {
-  components: { MenuBlock }
+  components: { ArrowBlock }
 }
 ```
+
+**Attributes**
+
+Attribute | Values | Description
+--|--|--
+`noArrow` | `Boolean` | Set this attribute to remove an arrow. Then you can use it as a normal block.
 
 **Slots**
 - `icon`: You can add an icon to a block item.
@@ -145,7 +151,7 @@ export default {
 
 **Examples**
 ```html
-<MenuBlock>
+<ArrowBlock>
   <template v-slot:icon>
     <!-- you should include a classname 'icon' -->
     <span class="icon my-icon"></span>
@@ -154,7 +160,7 @@ export default {
   <template v-slot:content>
     My Block Item
   </template>
-</MenuBlock>
+</ArrowBlock>
 ```
 ```scss
 .my-icon {
