@@ -13,7 +13,7 @@
   - [Grid](#grid)
 
 - Blocks
-  - [ArrowBlock](#menublock)
+  - [ArrowBlock](#arrowblock)
   - [Accordion](#accordion)
 
 ---
