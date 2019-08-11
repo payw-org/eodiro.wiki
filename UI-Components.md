@@ -22,7 +22,11 @@
 
 ### Button
 
-> Button's height is `3rem`. So if you wish to add an icon, its height should not exceed the height.
+**NOTE**
+
+- Labels should not wrap to multilines or exceed the width of minimum size of button.
+- So try to make labels as short as possible while conveying a comprehensive meaning.
+- If you plan to add an icon to a button, also it should not exceed the button's height.
 
 ```html
 <Button>Click Me</Button>
@@ -35,6 +39,12 @@ export default {
 }
 ```
 
+**Attributes**
+
+Attribute | Values | Description
+--|--|--
+`full` | `Boolean` | Set this attribute to make a button fit to parent's width. `full` and `full="true"` is the same.
+
 **Events**
 - `@click`
 
@@ -43,7 +53,7 @@ export default {
 ### Input
 
 ```html
-<Input v-model="value" />
+<Input v-model="myInputValue" />
 ```
 ```js
 import { Input } from '~/components/ui'
@@ -51,7 +61,7 @@ import { Input } from '~/components/ui'
 export default {
   components: { Input },
   data() {
-    value: ''
+    myInputValue: ''
   }
 }
 ```
