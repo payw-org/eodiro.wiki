@@ -110,7 +110,7 @@ export default {
 
 Attribute | Values | Description
 --|--|--
-`proportion` | `"small" | "medium" | "large"` | Decides grid minimum size. Passing nothing equals to "medium".
+`proportion` | `"small" \| "medium" \| "large"` | Decides grid minimum size. Passing nothing equals to "medium".
 
 ## Blocks
 
