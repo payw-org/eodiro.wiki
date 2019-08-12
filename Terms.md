@@ -5,7 +5,7 @@ It is our software's name.
 
 ## App
 
-Apps indicate top level functions listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode for further children routes.
+Apps indicate top level functions listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode at further children routes.
 
 
 ### AppName
