@@ -13,12 +13,11 @@ Apps indicate top level functions listed in the eodiro's home page, including ho
 They are lowercase and concatenated with a dash character because they are also frequently used in the html document as a class name.
 
 - class-search
-- donation
+- donate
 - home
 - inquiry
 - meal
 - preferences
-- review
 - vacant
 
 
