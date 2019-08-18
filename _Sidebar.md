@@ -12,7 +12,10 @@
 - [Tiles](Tiles)
 
 **Middleware**
-- [RouteChange](RouteChange)
+- [routeChange](routeChange)
+
+**Mixins**
+- [pageBase](pageBase)
 
 **Plugins**
 - [EodiroDialog](EodiroDialog)
