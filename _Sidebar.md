@@ -8,7 +8,7 @@
 
 **Components**
 - [Banner](Banner)
-- [EodiroPageBase](EodiroPageBase)
+- [EodiroPageBase (deprecated)](EodiroPageBase)
 - [Tiles](Tiles)
 
 **Middleware**
