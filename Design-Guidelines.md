@@ -6,6 +6,8 @@
 
 ---
 
+- UI 6
+
 - [Layouts](#layouts)
 - [Responsive Design](#responsive-design)
 - [Typography](#typography)
