@@ -3,22 +3,23 @@
 It is our software's name.
 
 
-## App
+## Apps (Entries)
 
-Apps indicate top level functions listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode at further children routes.
+Apps indicate top level functionalities listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode at further children routes.
 
 
-### AppName
+### App Name (Entry Name)
 
 They are lowercase and concatenated with a dash character because they are also frequently used in the html document as a class name.
 
-- class-search
-- donate
 - home
-- inquiry
-- meal
-- preferences
 - vacant
+- search-class
+- clubs
+- meal
+- inquiry
+- donation
+- preferences
 
 
 ## Banner
