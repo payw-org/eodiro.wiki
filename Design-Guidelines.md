@@ -38,10 +38,10 @@ Only use `rem` when you define a size. The `rem`ed size will automatically chang
 
 **Variables**
 
-Name | Value | Description
+Name | Description
 --|--|--
-`$width-step--1` | `700px` | If the viewport width is smaller than this, consider it as mobile environment.
-`$width-step--2` | `1400px` | Larger screen needs larger UI.
+`$width-step--1` | If the viewport width is smaller than this, consider it as mobile environment.
+`$width-step--2` | Larger screen needs larger UI.
 
 **Mixins**
 
@@ -104,18 +104,18 @@ Mixin | Description
 
 **Variables**
 
-Name | Value | Description
+Name | Description
 --|--|--
-`$c-step--4` | `#ff3852` | A primary color across the entire system.
+`$c-step--4` | A primary color across the entire system.
 
 ### Background Colors
 
 **Variables**
 
-Name | Value | Description
+Name | Description
 --|--|--
-`$base-white-blue` | `#f5f6f8` | Slightly bluish white color for elements fill.
-`$base-black-soft` | `#1f1f1f` | Black color for elements fill.
+`$base-white-blue` | Slightly bluish white color for elements fill.
+`$base-black-soft` | Black color for elements fill.
 
 **Mixins**
 
@@ -132,10 +132,10 @@ Mixin | Light Mode | Dark Mode
 
 **Variables**
 
-Name | Value | Description
+Name | Description
 --|--|--
-`$t-white` | `rgba(#fff, 0.05)` | Translucent white for light mode.
-`$t-black` | `rgba(#000, 0.05)` | Translucent black for dark mode.
+`$t-white` | Translucent white for light mode.
+`$t-black` | Translucent black for dark mode.
 
 **Mixins**
 
@@ -148,11 +148,11 @@ Mixin | Light Mode | Dark Mode
 
 **Variables**
 
-Name | Value | Description
+Name | Description
 --|--|--
-`$base-black` | `#222` | Softly dimmed black color for texts.
-`$base-white` | `#f8f8f8` | Softly dimmed white color for texts.
-`$base-gray` | `#949494` | Gray color that looks great on both light mode and dark mode.
+`$base-black` | Softly dimmed black color for texts.
+`$base-white` | Softly dimmed white color for texts.
+`$base-gray` | Gray color that looks great on both light mode and dark mode.
 
 **Mixins**
 
@@ -181,6 +181,6 @@ Mixin | Description
 
 Name | Value | Description
 --|--|--
-`$slight-gap` | `0.5rem` | Between contents which are densely positioned.
-`$gentle-gap` | `1rem` | Block level element's padding or between contents inside of it.
-`$posh-gap` | `1.35rem` | Between block level elements.
+`$slight-gap` | Between contents which are densely positioned.
+`$gentle-gap` | Block level element's padding or between contents inside of it.
+`$posh-gap` | Between block level elements.
