@@ -27,11 +27,11 @@ Padding, margin, width, max-width and all other style attributes for the master 
 
 **Variables**
 
-Name | Value | Description
---|--|--
-`$master-content-max-width` | `70rem` | Max width of master content.
-`$master-content-top-gap` | `2rem` | Gap from the banner.
-`$master-content-bottom-gap` | `8rem` | Gap from the bottom.
+Name | Description
+--|--
+`$master-content-max-width` | Max width of master content.
+`$master-content-top-gap` | Gap from the banner.
+`$master-content-bottom-gap` | Gap from the bottom.
 
 ## Responsive Design
 Only use `rem` when you define a size. The `rem`ed size will automatically change based on devices' viewport width.
@@ -39,7 +39,7 @@ Only use `rem` when you define a size. The `rem`ed size will automatically chang
 **Variables**
 
 Name | Description
---|--|--
+--|--
 `$width-step--1` | If the viewport width is smaller than this, consider it as mobile environment.
 `$width-step--2` | Larger screen needs larger UI.
 
@@ -105,7 +105,7 @@ Mixin | Description
 **Variables**
 
 Name | Description
---|--|--
+--|--
 `$c-step--4` | A primary color across the entire system.
 
 ### Background Colors
@@ -113,7 +113,7 @@ Name | Description
 **Variables**
 
 Name | Description
---|--|--
+--|--
 `$base-white-blue` | Slightly bluish white color for elements fill.
 `$base-black-soft` | Black color for elements fill.
 
@@ -133,7 +133,7 @@ Mixin | Light Mode | Dark Mode
 **Variables**
 
 Name | Description
---|--|--
+--|--
 `$t-white` | Translucent white for light mode.
 `$t-black` | Translucent black for dark mode.
 
@@ -149,7 +149,7 @@ Mixin | Light Mode | Dark Mode
 **Variables**
 
 Name | Description
---|--|--
+--|--
 `$base-black` | Softly dimmed black color for texts.
 `$base-white` | Softly dimmed white color for texts.
 `$base-gray` | Gray color that looks great on both light mode and dark mode.
@@ -179,8 +179,8 @@ Mixin | Description
 
 **Variables**
 
-Name | Value | Description
---|--|--
+Name | Description
+--|--
 `$slight-gap` | Between contents which are densely positioned.
 `$gentle-gap` | Block level element's padding or between contents inside of it.
 `$posh-gap` | Between block level elements.
