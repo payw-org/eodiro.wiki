@@ -5,7 +5,7 @@ It is our software's name. "어디로" in Korean.
 
 ## Hamlets
 
-Apps indicate top level functionalities listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode at further children routes.
+**_Hamlets_** indicate top level functionalities listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode at further children routes.
 
 
 ### Hamlet Name
