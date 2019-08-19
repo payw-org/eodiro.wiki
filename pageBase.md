@@ -25,4 +25,4 @@ It provides common functionalities across pages.
 
 For now, it
 
-- Saves and restores scroll position when the page is activated.
+- Saves and restores scroll position when the page is deactivated or activated.
