@@ -1,16 +1,16 @@
-## eodiro(어디로)
+## eodiro
 
-It is our software's name.
+It is our software's name. "어디로" in Korean.
 
 
-## Apps (Entries)
+## Hamlets
 
 Apps indicate top level functionalities listed in the eodiro's home page, including home itself. Each App has its own icon and the [Banner](Banner) is large on these Apps' starting page. Banner becomes a mini mode at further children routes.
 
 
-### App Name (Entry Name)
+### Hamlet Name
 
-They are lowercase and concatenated with a dash character because they are also frequently used in the html document as a class name.
+They consist of lowercase and concatenated with a dash(-) because they are also frequently used in the html document as a class name.
 
 - home
 - vacant
