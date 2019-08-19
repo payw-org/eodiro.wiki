@@ -2,14 +2,13 @@
 
 **eodiro Banner** is a new challenging UI design which is extending the original tile design of previous version of eodiro.
 
-
 ## Tiles
 A heart of identities of eodiro. It automatically generates the enough number of tiles by calculating the size of the Banner. It is only visible at home.
 
 For more information, read [Tiles](Tiles).
 
 ## Mini Mode
-<img width="1276" alt="Screen Shot 2019-07-30 at 11 07 13 AM" src="https://user-images.githubusercontent.com/19797697/62095165-836b0180-b2ba-11e9-81e2-1626becf5ddb.png">
+<img width="100%" alt="Screen Shot 2019-08-19 at 9 29 48 AM" src="https://user-images.githubusercontent.com/19797697/63232573-f20d0080-c263-11e9-9815-cdbe472d87c5.png">
 
 [Apps](Terms/#app) pages when it is scrolled down and all the chilren pages under the Apps should use **_mini mode_** to deliver users a tidy experience.
 
@@ -26,6 +25,10 @@ export default {
   }
 }
 ```
+
+Default | Mini Mode
+:---:|:---:
+![](https://user-images.githubusercontent.com/19797697/63232596-3b5d5000-c264-11e9-8c86-9a949bd2712b.png)  |  ![](https://user-images.githubusercontent.com/19797697/63232597-3ef0d700-c264-11e9-9ef7-24b01e5db58e.png)
 
 ## Sizes
 Check `_variables.scss` partial.
