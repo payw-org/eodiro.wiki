@@ -14,7 +14,7 @@ For more information, read [Tiles](Tiles).
 [Apps](Terms/#app) pages when it is scrolled down and all the chilren pages under the Apps should use **_mini mode_** to deliver users a tidy experience.
 
 ### intersectionObserver and Sentinel
-A **_sentinel_** element exists globally at a suitable distance from the top relatively to the Banner. Whenever it appears and disappears, an [intersectionObserver](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) observes its visibility and toggles mini mode.
+A **_sentinel_** element is placed globally at a suitable distance from the top relatively to the Banner. Whenever it appears and disappears, an [intersectionObserver](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) observes its visibility and toggles mini mode.
 
 ### How to apply forced mini mode?
 Set an object key `bannerMode` to `'mini'` inside the chilren pages. For these pages, the banner always stays as mini mode. This is necessary for children pages and you must always apply this option for all of them.
