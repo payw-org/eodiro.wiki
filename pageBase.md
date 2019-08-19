@@ -1,6 +1,6 @@
 This is a Vue mixin which all page components should extend.
 
-## Migration from EodiroPageBase to pageBase
+## Migration from `EodiroPageBase` to `pageBase`
 
 Older
 ```js
