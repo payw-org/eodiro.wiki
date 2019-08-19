@@ -1,4 +1,4 @@
-This is a Vue mixin which all pages components should extend.
+This is a Vue mixin which all page components should extend.
 
 ## Migration from EodiroPageBase to pageBase
 
