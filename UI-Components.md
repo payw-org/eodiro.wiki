@@ -1,5 +1,7 @@
 **eodiro UI Components** is a set of reusable Vue components to be used instead of original HTML tags. It gives you much faster, unified and flexible development experience.
 
+> Be aware that components where their names are the same as HTML default elements tags cannot be used inside HTML template(not recommended). For example, `<Button />` is different from `<button />`. `<button />` creates an HTML default button element.
+
 ---
 
 - Basic
