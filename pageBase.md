@@ -1,7 +1,5 @@
 This is a Vue mixin which all pages components should extend.
 
-> **_NOTE:_** [EodiroPageBase](EodiroPageBase) is deprecated.
-
 ## Migration from EodiroPageBase to pageBase
 
 Older
