@@ -21,4 +21,4 @@
 - [CustomEvent](CustomEvent)
 - [Modules](Modules)
 - [Plugins](Plugins)
-- [Vuex Store](Vuex Store)
+- [Vuex Store](Vuex-Store)
