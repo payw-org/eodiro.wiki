@@ -23,3 +23,4 @@
 - [Design Guidelines](Design-Guidelines)
 - [UI Components](UI-Components)
 - [CustomEvent](CustomEvent)
+- [Modules](Modules)
