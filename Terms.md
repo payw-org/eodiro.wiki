@@ -26,20 +26,6 @@ They consist of lowercase and concatenated with a dash(-) because they are also 
 
 [See more](Banner)
 
-
-## routeMap
-
-It is needed to know the previous page using current app name and current route name.
-
-```javascript
-const routeMap = {
-  appName1: ['app1-route1', 'app1-route2', ...],
-  appName2: ['app2-route1', 'app2-route2', ...],
-  ...
-}
-```
-
-
 ## Page Component Name
 
 All the Vue components under `pages` directory should have their own **_unique_** name to be properly cached.
@@ -49,7 +35,6 @@ export default {
   name: 'home'
 }
 ```
-
 
 ## Page Depth
 
