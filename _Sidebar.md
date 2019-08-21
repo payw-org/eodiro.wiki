@@ -8,7 +8,7 @@
 - [Terms](Terms)
 - [Design Guidelines](Design-Guidelines)
 - [UI Components](UI-Components)
-- [CustomEvent](CustomEvent)
+- [CustomEvents](CustomEvents)
 - [Modules](Modules)
 - [Plugins](Plugins)
 - [Vuex Store](Vuex-Store)
