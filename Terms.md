@@ -28,31 +28,20 @@ They consist of lowercase and concatenated with a dash(-) because they are also 
 
 ## Page Component Name
 
-All the Vue components under `pages` directory should have their own **_unique_** name to be properly cached.
+All the Vue components under `pages` directory should have their own **_unique_** name to be properly cached. You can simply create this name by following the rule.
+
+### Naming Rule
+
+Concatenate directory/file names sequentially with kebeb-case.
+
+**Examples**
+
+- `/pages/community/_postId.vue` -> `_postId.vue`'s name should be `community-postId`.
+- `/pages/preferences/index.vue` -> `index.vue`'s name should be `preferences-index`.
+- `/pages/vacant/_buildingId/_floorId.vue` -> `_floorId.vue`'s name should be `vacant-buildingId-floorId`.
 
 ```javascript
 export default {
-  name: 'home'
-}
-```
-
-## Page Depth
-
-[`route-change`](RouteChange) middleware uses it to determine the route direction.
-
-| Direction | Condition |
-| -- | -- |
-| forward | from depth < to depth |
-| backward | from depth > to depth |
-
-### Declaration
-
-Page depths are declared in the page component's meta. Here is an example.
-
-```javascript
-export default {
-  meta: {
-    depth: 3 // home(index) is 0
-  }
+  name: 'unique-component-name'
 }
 ```
