@@ -1,11 +1,5 @@
 **[Home](Home)**
 
-**[Terms](Terms)**
-
-**[Design Guidelines](Design-Guidelines)**
-
-**[UI Components](UI-Components)**
-
 **Components**
 - [Banner](Banner)
 - [EodiroPageBase (deprecated)](EodiroPageBase)
@@ -25,4 +19,7 @@
 - banner
 
 **Documentation**
+- [Terms](Terms)
+- [Design Guidelines](Design-Guidelines)
+- [UI Components](UI-Components)
 - [CustomEvent](CustomEvent)
