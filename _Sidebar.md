@@ -8,9 +8,6 @@
 **Middleware**
 - [routeChange (deprecated)](routeChange)
 
-**Mixins**
-- [pageBase](pageBase)
-
 **Plugins**
 - [EodiroDialog](EodiroDialog)
 
