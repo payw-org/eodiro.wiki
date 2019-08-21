@@ -22,3 +22,4 @@
 - [Modules](Modules)
 - [Plugins](Plugins)
 - [Vuex Store](Vuex-Store)
+- [Mixins](Mixins)
