@@ -6,7 +6,7 @@
 - [Tiles](Tiles)
 
 **Middleware**
-- [routeChange](routeChange)
+- [routeChange (deprecated)](routeChange)
 
 **Mixins**
 - [pageBase](pageBase)
