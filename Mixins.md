@@ -1,7 +1,7 @@
-# pageBase
+## pageBase
 This is a Vue mixin which all page components should extend.
 
-## Migration from `EodiroPageBase` to `pageBase`
+### Migration from `EodiroPageBase` to `pageBase`
 
 Older
 ```js
@@ -21,7 +21,7 @@ export default {
 }
 ```
 
-## What it does?
+### What it does?
 It provides common functionalities across pages.
 
 For now, it
