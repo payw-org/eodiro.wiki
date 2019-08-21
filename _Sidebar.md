@@ -20,4 +20,5 @@
 - [UI Components](UI-Components)
 - [CustomEvent](CustomEvent)
 - [Modules](Modules)
-- [store](store)
+- [Plugins](Plugins)
+- [Store](Store)
