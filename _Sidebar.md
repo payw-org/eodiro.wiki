@@ -2,11 +2,7 @@
 
 **Components**
 - [Banner](Banner)
-- [EodiroPageBase (deprecated)](EodiroPageBase)
 - [Tiles](Tiles)
-
-**Middleware**
-- [routeChange (deprecated)](routeChange)
 
 **Documentation**
 - [Terms](Terms)
