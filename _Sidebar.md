@@ -14,9 +14,6 @@
 **Plugins**
 - [EodiroDialog](EodiroDialog)
 
-**Store**
-- [index](store_index)
-
 **Documentation**
 - [Terms](Terms)
 - [Design Guidelines](Design-Guidelines)
