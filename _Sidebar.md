@@ -8,9 +8,6 @@
 **Middleware**
 - [routeChange (deprecated)](routeChange)
 
-**Plugins**
-- [EodiroDialog](EodiroDialog)
-
 **Documentation**
 - [Terms](Terms)
 - [Design Guidelines](Design-Guidelines)
