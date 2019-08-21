@@ -16,7 +16,6 @@
 
 **Store**
 - [index](store_index)
-- banner
 
 **Documentation**
 - [Terms](Terms)
@@ -24,3 +23,4 @@
 - [UI Components](UI-Components)
 - [CustomEvent](CustomEvent)
 - [Modules](Modules)
+- [store](store)
