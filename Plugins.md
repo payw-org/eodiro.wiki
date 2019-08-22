@@ -17,8 +17,11 @@ new Dialog().confirm('Do you confirm?')
     } else {
       // User declines
     }
-  }).catch((error) => {
-    // Error handling
-    console.error(error)
   })
+
+// Using async/await
+async funcName () {
+  const choice = await new Dialog().confirm('Do you confirm?')
+  // Do something
+}
 ```
