@@ -10,9 +10,9 @@ import Dialog from '~/plugins/eodiro-dialog'
 new Dialog().alert('Alert')
 
 new Dialog().confirm('Do you confirm?')
-  .then((response) => {
+  .then((choice) => {
     // Asynchronous
-    if (response.data) {
+    if (choice) {
       // User confirms
     } else {
       // User declines
