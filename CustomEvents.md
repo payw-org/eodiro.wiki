@@ -31,3 +31,10 @@ EventName | When
 --- | ---
 `bannerminified` | The banner enters mini mode.
 `bannerspreaded` | The banner spreads to original size.
+
+### Go Back Button
+
+EventName | When
+--- | ---
+`gobackbtnappeared` | Go back button is appeared.
+`gobackbtnhidden` | Go back button is hidden.
