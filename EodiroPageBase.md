@@ -1,1 +1,0 @@
-> **_NOTE:_** This Vue component is deprecated. Check out [pageBase](pageBase) mixin instead.
