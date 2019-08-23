@@ -12,4 +12,4 @@
 - [Modules](Modules)
 - [Plugins](Plugins)
 - [Vuex Store](Vuex-Store)
-- [Vue Mixins](Vue Mixins)
+- [Vue Mixins](Vue-Mixins)
