@@ -1,1 +1,0 @@
-This plugin replaces browser's default dialogs.
