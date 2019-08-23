@@ -11,5 +11,6 @@
 - [CustomEvents](CustomEvents)
 - [Modules](Modules)
 - [Plugins](Plugins)
+- [Middleware](Middleware)
 - [Vuex Store](Vuex-Store)
 - [Vue Mixins](Vue-Mixins)
