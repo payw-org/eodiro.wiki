@@ -1,1 +1,0 @@
-> **_NOTE:_** This middleware is temporarily deprecated since it does nothing.
