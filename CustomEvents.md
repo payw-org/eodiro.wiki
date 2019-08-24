@@ -20,6 +20,16 @@ Argument | Type | Description
 `target` | `HTMLElement \| Element` | Used for identifying the existence and garbage collecting
 `listener` | `EventListenerOrEventListenerObject` | Callback function
 
+```js
+export default {
+  mounted() {
+    CEM.addEventListener('scrollends', this.$el, () => {
+      console.log('Load more data')
+    })
+  }
+}
+```
+
 ## Events List
 
 ### Page transition
@@ -36,7 +46,7 @@ EventName | When
 EventName | When
 --- | ---
 `scrollrestored` | After page enters and restores its scroll position. Only available when the route changing direction is backward.
-`scrollends` | Scroll reached to bottom of the page.
+`scrollends` | Scroll reached to bottom of the page(not the target).
 
 ### Banner
 
@@ -51,11 +61,3 @@ EventName | When
 --- | ---
 `gobackbtnappeared` | Go back button is appeared.
 `gobackbtnhidden` | Go back button is hidden.
-
-## Usage
-
-```js
-import { CEM } from '~/plugins/custom-event-manager'
-
-CEM.addEventListener('scrollends', targetElement, callback)
-```
