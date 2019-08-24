@@ -22,9 +22,11 @@ Argument | Type | Description
 
 Since a custom event is attached to `document`, second argument `target` is used as an identifier of the event listener's reference.
 
+> **eodiro** auto-caches previous routes(pages) components. So the event listeners which are attached on `mounted()` hook will be lost when the route goes forward.
+
 ```js
 export default {
-  mounted() {
+  activated() {
     CEM.addEventListener('scrollends', this.$el, () => {
       console.log('Load more data')
     })
