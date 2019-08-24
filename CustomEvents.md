@@ -36,7 +36,7 @@ export default {
 
 ## Events List
 
-### Page transition
+### Page Transition
 
 EventName | When
 --- | ---
