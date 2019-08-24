@@ -95,6 +95,7 @@ export default {
 Attribute | Values | Description
 --|--|--
 `noArrow` | `Boolean` | Set this attribute to remove an arrow. Then you can use it as a normal block.
+`link` | `String` | You can specify where to go when click a block.
 
 **Slots**
 - `icon`: You can add an icon to a block item.
@@ -102,7 +103,7 @@ Attribute | Values | Description
 
 **Examples**
 ```html
-<ArrowBlock>
+<ArrowBlock link="https://eodiro.com">
   <template v-slot:icon>
     <!-- you should include a classname 'icon' -->
     <span class="icon my-icon"></span>
