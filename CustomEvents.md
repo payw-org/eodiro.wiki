@@ -1,11 +1,18 @@
 To develop effeciently, we're providing some useful events(hooks) to use.
 
+## ⚠️ Important Note
+
+Custom events are attached to `document` object. So Unlike Vue's event handling, they are not automatically detached. You should manually remove event listeners when a Vue instance is being destroyed.
+
 ## Usage
 
 ```js
-document.addEventListener('beforepageleave', (e) => {
-  // Do something here
-})
+mounted() {
+  document.addEventListener('beforepageleave', callback)
+},
+beforeDestroy() {
+  document.removeEventListener('beforepageleave', callback)
+}
 ```
 
 ## Events List
