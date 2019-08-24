@@ -80,7 +80,7 @@ Attribute | Values | Description
 It creates general right-arrowed menu block item.
 
 ```html
-<ArrowBlock></ArrowBlock>
+<ArrowBlock />
 ```
 ```js
 import { ArrowBlock } from '~/components/ui
@@ -125,7 +125,7 @@ Attribute | Values | Description
 It is a collapsable(foldable) block element.
 
 ```html
-<Accordion></Accordion>
+<Accordion />
 ```
 ```js
 import { Accordion } from '~/components/ui
