@@ -8,8 +8,8 @@
   - [Button](#button)
 
 - Form
-  - [Input](#input) **_@deprecated_**
-  - [Textarea](#textarea) **_@deprecated_**
+  - Input (**deprecated**)
+  - Textarea (**deprecated**)
 
 - Layouts
   - [Grid](#grid)
@@ -49,57 +49,6 @@ Attribute | Values | Description
 
 **Events**
 - `@click`
-
-## Form
-
-### Input
-
-```html
-<Input v-model="myInputValue" />
-```
-```js
-import { Input } from '~/components/ui'
-
-export default {
-  components: { Input },
-  data() {
-    myInputValue: ''
-  }
-}
-```
-
-**Bindings**
-- `v-model`
-
-**Events**
-- `@keydown`
-- `@keyup`
-- `@keypress`
-
-### Textarea
-
-```html
-<Textarea v-model="content" />
-```
-```js
-import { Textarea } from '~/components/ui'
-
-export default {
-  components: { Textarea },
-  data() {
-    content: ''
-  }
-}
-```
-
-**Bindings**
-- `v-model`
-
-**Events**
-- `@keydown`
-- `@keyup`
-- `@keypress`
-
 
 ## Layouts
 
