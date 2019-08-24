@@ -6,6 +6,6 @@ It contains basic states, mutations, actions and getters related to eodiro app i
 
 | Name | Type | Default | Description |
 |--|--|--|--|
-| `colorSchemeClassName` | `String` | `"light-mode"` | A color scheme mode's classname which will be injected into `html` tag. |
-| `cachedComponents` | `Array<String>` | `[]` | Caches pages' components and is passed in `keep-alive` attributes of `<Nuxt />` and `<NuxtChild />`. |
-| `hamletList` | `Array<String>` | `[...]` | Hamlet names list. |
+| `colorSchemeClassName` | `String` | `"light-mode"` | A color scheme mode's classname which will be injected into `html` tag |
+| `cachedComponents` | `Array<String>` | `[]` | Caches pages' components and is passed in `keep-alive` attributes of `<Nuxt />` and `<NuxtChild />` |
+| `hamletList` | `Array<String>` | `[...]` | Hamlet names list |
