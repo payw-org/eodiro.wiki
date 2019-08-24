@@ -40,28 +40,28 @@ export default {
 
 EventName | When
 --- | ---
-`beforepageleave` | Route change occurs and before page starts to leave.
-`afterpageleave` | After current page leaves.
-`beforepageenter` | Route change occurs and before destination page starts to enter.
-`afterpageenter` | After destination page enters.
+`beforepageleave` | Route change occurs and before page starts to leave
+`afterpageleave` | After current page leaves
+`beforepageenter` | Route change occurs and before destination page starts to enter
+`afterpageenter` | After destination page enters
 
 ### Scroll
 
 EventName | When
 --- | ---
-`scrollrestored` | After page enters and restores its scroll position. Only available when the route changing direction is backward.
-`scrollends` | Scroll reached to bottom of the page(not the target).
+`scrollrestored` | After page enters and restores its scroll position. Only available when the route changing direction is backward
+`scrollends` | Scroll reached to bottom of the page(not the target)
 
 ### Banner
 
 EventName | When
 --- | ---
-`bannerminified` | The banner enters mini mode.
-`bannerspreaded` | The banner spreads to original size.
+`bannerminified` | The banner enters mini mode
+`bannerspreaded` | The banner spreads to original size
 
 ### Go Back Button
 
 EventName | When
 --- | ---
-`gobackbtnappeared` | Go back button is appeared.
-`gobackbtnhidden` | Go back button is hidden.
+`gobackbtnappeared` | Go back button is appeared
+`gobackbtnhidden` | Go back button is hidden
