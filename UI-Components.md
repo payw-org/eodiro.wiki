@@ -8,8 +8,8 @@
   - [Button](#button)
 
 - Form
-  - [Input](#input)
-  - [Textarea](#textarea)
+  - [Input](#input) **_@deprecated_**
+  - [Textarea](#textarea) **_@deprecated_**
 
 - Layouts
   - [Grid](#grid)
