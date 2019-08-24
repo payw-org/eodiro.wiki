@@ -1,16 +1,24 @@
-To develop effeciently, we're providing some useful events(hooks) to use.
+To develop effeciently, we're providing some useful events. You can hook your callback functions whenever custom events occur.
 
-## ⚠️ Important Note
+## CustomEventManager
 
-Custom events are attached to `document` object. So Unlike Vue's event handling, they are not automatically detached. You should manually remove event listeners when a Vue instance is being destroyed.
+Custom events are attached directly to `document` object. Unlike Vue's event handling, they are not automatically detached. So you should manually remove event listeners when a Vue instance is being destroyed.
 
-## Usage
+However, we created an useful util for this situation. With `CustomEventManager`, `CEM` in shorthand, you don't have to consider the problem just mentioned above. When the event is dispatched, CEM garbage-collects event listeners attatched to the elements where they don't exist in document object.
 
 ```js
 import { CEM } from '~/plugins/custom-event-manager'
-
-CEM.addEventListener('beforepageleave', callback)
 ```
+
+### API
+
+**`addEventListener(eventName, target, listener)`**
+
+Argument | Type | Description
+--|--|--
+`eventName` | `AvailableEventNames` | See [Events List](#Events-List)
+`target` | `HTMLElement \| Element` | Used for identifying the existence and garbage collecting
+`listener` | `EventListenerOrEventListenerObject` | Callback function
 
 ## Events List
 
@@ -43,3 +51,11 @@ EventName | When
 --- | ---
 `gobackbtnappeared` | Go back button is appeared.
 `gobackbtnhidden` | Go back button is hidden.
+
+## Usage
+
+```js
+import { CEM } from '~/plugins/custom-event-manager'
+
+CEM.addEventListener('scrollends', targetElement, callback)
+```
