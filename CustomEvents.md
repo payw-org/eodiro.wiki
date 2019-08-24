@@ -7,12 +7,9 @@ Custom events are attached to `document` object. So Unlike Vue's event handling,
 ## Usage
 
 ```js
-mounted() {
-  document.addEventListener('beforepageleave', callback)
-},
-beforeDestroy() {
-  document.removeEventListener('beforepageleave', callback)
-}
+import { CEM } from '~/plugins/custom-event-manager'
+
+CEM.addEventListener('beforepageleave', callback)
 ```
 
 ## Events List
