@@ -20,6 +20,8 @@ Argument | Type | Description
 `target` | `HTMLElement \| Element` | Used for identifying the existence and garbage collecting
 `listener` | `EventListenerOrEventListenerObject` | Callback function
 
+Since a custom event is attached to `document`, second argument `target` is used as an identifier of the event listener's reference.
+
 ```js
 export default {
   mounted() {
