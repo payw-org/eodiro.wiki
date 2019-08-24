@@ -57,7 +57,7 @@ Attribute | Values | Description
 This component creates a grid container. Children items will be automatically wrapped down to next lines when they reach the minimum width.
 
 ```html
-<Grid></Grid>
+<Grid proportion="small" />
 ```
 ```js
 import { Grid } from '~/components/ui
