@@ -1,27 +1,31 @@
 ## eodiro Dialog
 
-It replaces browser's default `window.alert`and `window.confirm`.
-
-### Usage
-
-```js
+```ts
 import Dialog from '~/plugins/eodiro-dialog'
+```
 
-new Dialog().alert('Alert')
+**`alert(message)`**
 
+```ts
+new Dialog().alert('Hello World!')
+```
+
+**`confirm(message)`**
+
+```ts
 new Dialog().confirm('Do you confirm?')
-  .then((choice) => {
-    // Asynchronous
-    if (choice) {
-      // User confirms
-    } else {
-      // User declines
-    }
+  .then((response) => {
+    // Do something with response
   })
 
 // Using async/await
-async funcName () {
-  const choice = await new Dialog().confirm('Do you confirm?')
-  // Do something
+async function () {
+  const response = await new Dialog().confirm('Do you confirm?')
+  // Do something with response
 }
 ```
+
+**`vagabond(message)`**
+
+```ts
+new Dialog().vagabond('It disappears automatically after some time')
