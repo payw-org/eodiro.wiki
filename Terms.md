@@ -16,7 +16,7 @@ They consist of lowercase and concatenated with a dash(-) because they are also 
 - vacant
 - search-class
 - clubs
-- meal
+- meals
 - inquiry
 - donation
 - preferences
