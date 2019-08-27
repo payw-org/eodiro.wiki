@@ -28,7 +28,7 @@ They consist of lowercase and concatenated with a dash(-) because they are also 
 
 ## (⚠️ Important) Page Component Name
 
-All the Vue components under `pages` directory should have their own **_unique_** name to be properly cached. You can simply create this name by following the rule.
+All the Vue components under `pages` directory should have their own **_unique_** names to be properly cached. You can simply create this name by following the rule.
 
 ### Naming Rule
 
