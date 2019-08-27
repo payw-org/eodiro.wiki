@@ -1,9 +1,5 @@
 **[Home](Home)**
 
-**Components**
-- [Banner](Banner)
-- [Tiles](Tiles)
-
 **Documentation**
 - [Terms](Terms)
 - [Design Guidelines](Design-Guidelines)
@@ -14,3 +10,7 @@
 - [Middleware](Middleware)
 - [Vuex Store](Vuex-Store)
 - [Vue Mixins](Vue-Mixins)
+
+**Components**
+- [Banner](Banner)
+- [Tiles](Tiles)
