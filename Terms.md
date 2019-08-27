@@ -26,13 +26,13 @@ They consist of lowercase and concatenated with a dash(-) because they are also 
 
 [See more](Banner)
 
-## Page Component Name
+## (⚠️ Important) Page Component Name
 
 All the Vue components under `pages` directory should have their own **_unique_** name to be properly cached. You can simply create this name by following the rule.
 
 ### Naming Rule
 
-Concatenate directory/file names sequentially with kebeb-case.
+Concatenate directory/file names sequentially with kebeb-case. Since routes must be unique, also this naming rule always generates unique component names.
 
 **Examples**
 
@@ -42,6 +42,6 @@ Concatenate directory/file names sequentially with kebeb-case.
 
 ```javascript
 export default {
-  name: 'unique-component-name'
+  name: 'vacant-buildingId-floorId'
 }
 ```
