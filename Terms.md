@@ -32,7 +32,7 @@ All the Vue components under `pages` directory should have their own **_unique_*
 
 ### Naming Rule
 
-Concatenate directory/file names sequentially with kebeb-case. Since routes must be unique, also this naming rule always generates unique component names.
+Concatenate directory/file names sequentially with "-". Since routes must be unique, also this naming rule always generates unique component names.
 
 **Examples**
 
