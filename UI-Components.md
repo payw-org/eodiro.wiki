@@ -122,7 +122,7 @@ Name | Values | Description
 
 ### Accordion
 
-It is a collapsable(foldable) block element.
+A collapsable(foldable) block element.
 
 ```html
 <Accordion />
