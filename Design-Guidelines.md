@@ -6,8 +6,7 @@
 
 ---
 
-- UI 6
-
+- [UI 6](#UI-6)
 - [Layouts](#layouts)
 - [Responsive Design](#responsive-design)
 - [Typography](#typography)
@@ -16,6 +15,32 @@
 - [Spacing](#spacing)
 
 ---
+
+## UI 6
+
+Build and design UI faster with carefully predefined 6 steps of every aspect. You can pass number from 1 to 6 to Sass functions.
+
+### space()
+Returns proper gaps in `rem`.
+> **_NOTE:_** Will be deprecated and replaced with `s()`
+
+### radius()
+Returns proper border-radius amount in `rem`.
+> **_NOTE:_** Will be deprecated and replaced with `r()`
+
+### body()
+Returns font size for body content in `rem`. It doesn't always have to be "body". Use this function where you want smaller font size for titles or headers.
+> **_NOTE:_** Will be deprecated and replaced with `b()`
+
+### head()
+Returns font size for head content in `rem`. Same as `body()`, use this function where you want larger font size for bodies or any other places.
+> **_NOTE:_** Will be deprecated and replaced with `h()`
+
+### fw()
+Returns font-weight in `rem`. It reduces time for you from being thinking about what font weights are eligible. We properly assigned font weights to each number from 1 to 6. These options may be changed at some point.
+
+### lh()
+Returns line-height in `rem`.
 
 ## Layouts
 
