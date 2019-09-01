@@ -43,7 +43,7 @@ export default {
 
 **Props**
 
-Name | Values | Description
+Name | Types | Description
 --|--|--
 `full` | `Boolean` | Set this attribute to make a button fit to parent's width. `full` and `full="true"` is the same.
 
@@ -69,7 +69,7 @@ export default {
 
 **Props**
 
-Name | Values | Description
+Name | Types | Description
 --|--|--
 `proportion` | `"small" \| "medium" \| "large"` | Decides grid minimum size. Passing nothing equals to "medium".
 
@@ -92,7 +92,7 @@ export default {
 
 **Props**
 
-Name | Values | Description
+Name | Types | Description
 --|--|--
 `noArrow` | `Boolean` | Set this attribute to remove an arrow. Then you can use it as a normal block.
 `link` | `String` | You can specify where to go when click a block.
@@ -141,7 +141,7 @@ export default {
 
 **Props**
 
-Name | Values | Description
+Name | Types | Description
 --|--|--
 `elastic` | `Boolean` | Set this `true` to unset `min-height`
 
