@@ -201,13 +201,3 @@ Mixin | Description
   @include separator; // it will override border width and color
 }
 ```
-
-## Spacing
-
-**Variables**
-
-Name | Description
---|--
-`$slight-gap` | Between contents which are densely positioned.
-`$gentle-gap` | Block level element's padding or between contents inside of it.
-`$posh-gap` | Between block level elements.
