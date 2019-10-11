@@ -7,10 +7,6 @@
 - Basic
   - [Button](#button)
 
-- Form
-  - Input (**deprecated**)
-  - Textarea (**deprecated**)
-
 - Layouts
   - [Grid](#grid)
 
