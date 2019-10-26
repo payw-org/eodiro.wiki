@@ -56,8 +56,8 @@ EventName | When
 
 EventName | When
 --- | ---
-`bannerminified` | The banner enters mini mode
-`bannerspreaded` | The banner spreads to original size
+`bannerminified` | **(Deprecated)** The banner enters mini mode
+`bannerspreaded` | **(Deprecated)** The banner spreads to original size
 `bannertransitionended` | Banner's transition end when move through routes
 
 ### Go Back Button
