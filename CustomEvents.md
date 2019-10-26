@@ -7,7 +7,7 @@ Custom events are attached directly to `document` object. Unlike Vue's event han
 However, we created an useful util for this situation. With `CustomEventManager`, `CEM` in shorthand, you don't have to consider the problem just mentioned above. When the event is dispatched, CEM garbage-collects event listeners attatched to the elements where they don't exist in document object.
 
 ```js
-import { CEM } from '~/plugins/custom-event-manager'
+import { CEM } from '~/modules/custom-event-manager'
 ```
 
 ### API
@@ -58,6 +58,7 @@ EventName | When
 --- | ---
 `bannerminified` | The banner enters mini mode
 `bannerspreaded` | The banner spreads to original size
+`bannertransitionended` | Banner's transition end when move through routes
 
 ### Go Back Button
 
