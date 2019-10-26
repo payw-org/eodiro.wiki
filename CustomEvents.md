@@ -27,7 +27,7 @@ Since a custom event is attached to `document`, second argument `target` is used
 ```js
 export default {
   activated() {
-    CEM.addEventListener('scrollends', this.$el, () => {
+    CEM.addEventListener('scrollended', this.$el, () => {
       console.log('Load more data')
     })
   }
