@@ -14,9 +14,9 @@ They consist of lowercase and concatenated with a dash(-) because they are also 
 
 - home
 - vacant
-- search-class
+- lectures
 - clubs
-- meals
+- cafeteria
 - inquiry
 - donation
 - preferences
