@@ -1,3 +1,7 @@
+> 🚨 Wiki is now obsolete.
+
+> See the [`README.md`](https://github.com/payw-org/eodiro/blob/master/README.md) at root directory and other markdown documents under the [`docs/`](https://github.com/payw-org/eodiro/tree/master/docs).
+
 ## Welcome to eodiro Wiki
 
 These pages are intended for those who wish to contribute to https://eodiro.com.
